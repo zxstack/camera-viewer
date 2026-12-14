@@ -1,0 +1,7 @@
+# حزم التطبيق — تعمل بدون إنترنت بعد التثبيت
+# opencv-python-headless: قراءة بث RTSP (نسخة خفيفة بدون مكتبات رسومية ثقيلة)
+numpy
+opencv-python-headless
+pillow
+arabic-reshaper>=3.0
+python-bidi>=0.6
